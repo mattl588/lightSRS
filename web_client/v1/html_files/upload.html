@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Upload</title>
+    <script src="https://unpkg.com/dropzone@5/dist/min/dropzone.min.js"></script> <!-- Dropzone imports-->
+    <link rel="stylesheet" href="https://unpkg.com/dropzone@5/dist/min/dropzone.min.css" type="text/css" />
+</head>
+
+<body>
+    <a href="home.html"><img src="lightSRS.png" , width="200" , alt="lightSRS logo"></a>
+    <div id="dbStatus" , style="float: right;">Searching for Database</div>
+    <a href="login.html">
+        <h2 style="text-align:left;">Log In</h2>
+    </a>
+    <a href="review.html">
+        <h2 style="text-align:left;">Review</h2>
+    </a>
+    <a href="upload.html">
+        <h2 style="text-align:left;">•Upload</h2>
+    </a>
+    <h1 style="text-align:center">Drag your .txt file into the box below to upload</h1>
+    <form action="./uploaded_data" method="POST" class="dropzone" id="my-awesome-dropzone"></form>
+    <!-- Really ugly. Make a custom class/ID.-->
+    <!-- the "action" above is the URL endpoint. So, basically, once we upload, the info is sent to /uploaded_data, where we do a POST.-->
+    <script src="dbStatus.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,10 @@
+It seems this .txt file is tougher to parse than it first seemed. 
+
+
+Rule? If we have a space-like character outside of a <div>, that's the front-back distinction. 
+
+
+
+Also to-deal with:
+1. removing &nbsp, <div> blocks, etc. 
+
